@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="">
+        <h1>Unit Converter</h1>
+        <p>select unit type:</p><br>
+        <select name="selectunit" id="selectunit" class="width">
+            <option value="temperature">Temperature</option>
+            <option value="distance">Distance</option>
+        </select><br><br><br>
+        <input type="text" id="value" placeholder="enter value" class="width2"><br><br><br>
+        <select name="selectunit" id="selectunit2" class="width">
+            <option value="celcius">Celcius</option>
+            <option value="meter">meter</option>
+            <option value="fahrenheit">fahrenheit</option>
+            <option value="kilometer">kilometer</option>
+        </select><br><br><br>
+        <select name="selectunit" id="selectunit2" class="width">
+            <option value="celcius">Celcius</option>
+            <option value="meter">meter</option>
+            <option value="fahrenheit">fahrenheit</option>
+            <option value="kilometer">kilometer</option>
+        </select><br><br><br>
+        <button type="button" onclick="convert()">Convert</button><br><br><br>
+        <h3 id="result">Answer:</h3>
+    </form>
+    <script src="script.js"></script>
+</body>
+
+</html>
